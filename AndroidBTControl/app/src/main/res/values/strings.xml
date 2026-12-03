@@ -5,6 +5,114 @@
     <string name="brand_subtitle">MIT Media Lab Cooperation • Light Controller</string>
     <string name="brand_logo_desc">City Science Lab at Taipei Tech Logo</string>
 
-    <string name="hello_world">Hello world!</string>
-    <string name="action_settings">Settings</string>
+    <!-- Navigation Tabs -->
+    <string name="tab_control">Control</string>
+    <string name="tab_terminal">Terminal</string>
+    <string name="tab_devices_settings">Devices &amp; Settings</string>
+
+    <!-- Connection Banner & Status -->
+    <string name="status_connected_to">Connected: %1$s</string>
+    <string name="status_connecting_to">Connecting to %1$s…</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_error">Connection error: %1$s</string>
+    <string name="status_demo_badge">SIMULATED</string>
+    <string name="action_connect">Connect</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="action_reconnect">Reconnect</string>
+    <string name="action_choose_device">Select Device</string>
+
+    <!-- Permissions & Adapter Banners -->
+    <string name="perm_required_title">Bluetooth Permission Required</string>
+    <string name="perm_required_body">Grant Bluetooth permissions to list paired HC-06 controllers, scan nearby devices, and open RFCOMM serial connections.</string>
+    <string name="action_grant_permissions">Grant Permissions</string>
+    <string name="bt_disabled_title">Bluetooth is Turned Off</string>
+    <string name="bt_disabled_body">Enable Bluetooth to connect to physical HC-06 / Arduino controllers, or enable Simulated HC-06 Demo Mode in Settings.</string>
+    <string name="action_enable_bt">Enable Bluetooth</string>
+    <string name="bt_unsupported_body">Bluetooth hardware is unavailable on this device. You can still test all controls using Simulated HC-06 Demo Mode.</string>
+    <string name="action_enable_demo_now">Connect Demo HC-06</string>
+
+    <!-- Control Screen -->
+    <string name="section_primary_power">Primary Light Power</string>
+    <string name="cmd_power_on">Power ON</string>
+    <string name="cmd_power_off">Power OFF</string>
+    <string name="section_quick_commands">Custom Quick Commands</string>
+    <string name="action_add_command">Add Preset</string>
+    <string name="action_reset_defaults">Reset Defaults</string>
+    <string name="section_send_custom">Send Direct Command</string>
+    <string name="hint_command_input">Enter serial command (e.g. poweron)…</string>
+    <string name="action_send">Send</string>
+    <string name="section_recent_activity">Recent Serial Activity</string>
+    <string name="empty_recent_activity">No serial traffic yet. Connect to a device and trigger a light command.</string>
+    <string name="action_open_terminal">Full Terminal</string>
+
+    <!-- Command Preset Dialog -->
+    <string name="dialog_add_command_title">New Quick Command</string>
+    <string name="dialog_edit_command_title">Edit Quick Command</string>
+    <string name="field_command_label">Button Label</string>
+    <string name="field_command_payload">Serial Payload</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+
+    <!-- Terminal Screen -->
+    <string name="mode_text">Text</string>
+    <string name="mode_ascii">ASCII [c] (n)</string>
+    <string name="mode_hex">Hex</string>
+    <string name="filter_all">All</string>
+    <string name="filter_rx">RX</string>
+    <string name="filter_tx">TX</string>
+    <plurals name="terminal_stats">
+        <item quantity="one">RX: %1$d B • TX: %2$d B • %3$d entry</item>
+        <item quantity="other">RX: %1$d B • TX: %2$d B • %3$d entries</item>
+    </plurals>
+    <string name="terminal_auto_scroll">Auto-scroll</string>
+    <string name="action_copy_log">Copy</string>
+    <string name="action_clear_log">Clear</string>
+    <string name="toast_log_copied">Serial log copied to clipboard</string>
+    <string name="empty_terminal">Serial monitor is empty.</string>
+    <string name="entry_bytes_suffix">%1$d B</string>
+
+    <!-- Devices & Settings Screen -->
+    <string name="section_demo_device">Hardware-Free Demo Mode</string>
+    <string name="setting_demo_mode_title">Simulated HC-06 Light Controller</string>
+    <string name="setting_demo_mode_subtitle">Exposes a virtual Arduino Due + HC-06 device that responds realistically to poweron, powerof, and serial commands</string>
+    <string name="demo_device_name">HC-06 (CSL Light Simulator)</string>
+
+    <string name="section_paired_devices">Paired Bluetooth Devices</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_system_bt_settings">System Bluetooth Settings</string>
+    <string name="empty_paired_devices">No paired Bluetooth devices found. Pair your HC-06 (default PIN 1234 or 0000) via Scan or System Settings.</string>
+
+    <string name="section_nearby_devices">Nearby Classic Discovery</string>
+    <string name="action_start_scan">Scan Nearby</string>
+    <string name="action_stop_scan">Stop Scan</string>
+    <string name="action_pair">Pair</string>
+    <string name="device_bonded">Paired</string>
+    <string name="device_bonding">Pairing…</string>
+    <string name="device_unbonded">Unpaired</string>
+    <string name="device_unknown_name">Unknown Device</string>
+    <string name="empty_discovered_devices">Tap Scan Nearby to discover unpaired Bluetooth Classic modules in range.</string>
+
+    <string name="section_protocol_settings">Protocol &amp; Connection Settings</string>
+    <string name="setting_line_ending">Line Ending Appended on Send</string>
+    <string name="line_ending_lf">LF (\\n)</string>
+    <string name="line_ending_crlf">CRLF (\\r\\n)</string>
+    <string name="line_ending_cr">CR (\\r)</string>
+    <string name="line_ending_none">None (Raw)</string>
+    <string name="setting_auto_send_title">Auto-send Command on Connect</string>
+    <string name="setting_auto_send_subtitle">Immediately send an initialization command once RFCOMM connects (legacy MainActivity sent \"powerof\")</string>
+    <string name="setting_auto_send_payload">Auto-send Payload</string>
+    <string name="setting_insecure_rfcomm_title">Fallback to Insecure RFCOMM</string>
+    <string name="setting_insecure_rfcomm_subtitle">Retry with createInsecureRfcommSocketToServiceRecord if standard SPP handshake fails on clone HC-06 modules</string>
+
+    <string name="section_appearance_language">Appearance &amp; Language</string>
+    <string name="setting_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="setting_language">App Language</string>
+    <string name="lang_system">System Default</string>
+    <string name="lang_english">English</string>
+    <string name="lang_traditional_chinese">繁體中文</string>
 </resources>
