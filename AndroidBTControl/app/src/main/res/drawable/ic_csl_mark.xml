@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="98dp"
+    android:height="45dp"
+    android:viewportWidth="98"
+    android:viewportHeight="45">
+    <!-- City Science Lab 'C' outer geometric block -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M0,0H45V7H7V38H19V45H0Z" />
+    <!-- City Science Lab 'S' inner geometric block -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M13,13H45V20H20V25H45V45H26V38H38V32H13Z" />
+    <!-- First '+' mark -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M59,0H66V7H73V14H66V21H59V14H52V7H59Z" />
+    <!-- Second '+' mark -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M84,0H91V7H98V14H91V21H84V14H77V7H84Z" />
+    <!-- Light Accent Bar beneath ++ -->
+    <path
+        android:fillColor="#FFF59E0B"
+        android:pathData="M52,31H98V38H52Z" />
+</vector>
