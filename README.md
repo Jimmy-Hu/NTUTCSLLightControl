@@ -14,3 +14,4 @@ Bluetooth Classic (SPP / RFCOMM) lighting controller ecosystem developed for **M
 cd AndroidBTControl
 ./gradlew testDebugUnitTest lintDebug assembleDebug
 ```
+
