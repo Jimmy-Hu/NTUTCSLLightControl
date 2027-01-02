@@ -55,3 +55,14 @@ import tw.edu.ntut.csl.lightcontrol.ui.theme.CslAmber500
 import tw.edu.ntut.csl.lightcontrol.ui.theme.CslEmerald500
 import tw.edu.ntut.csl.lightcontrol.ui.theme.CslSky500
 import tw.edu.ntut.csl.lightcontrol.ui.theme.CslSlate900
+
+@Composable
+fun BrandHeader(
+    modifier: Modifier = Modifier,
+) {
+    Row(
+        modifier = modifier
+            .fillMaxWidth()
+            .padding(horizontal = 16.dp, vertical = 10.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
